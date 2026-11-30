@@ -55,11 +55,11 @@ for (let index = currentArray.length - 1; index >= 0; index -= 1) {
 oddNumbers.sort((first, second) => first - second);
 
 const me = {
-  firstName: "Alex",
-  lastName: "Smith",
-  age: 25,
-  favouriteColour: "blue",
-  dreamCar: "classic Porsche",
+  firstName: "Yaqeen",
+  lastName: "Davids",
+  age: 20,
+  favouriteColour: "green",
+  dreamCar: "lamborghini aventador svj",
 };
 
 me.favouriteFood = "pizza";
