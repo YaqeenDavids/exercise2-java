@@ -1,21 +1,21 @@
 function sum(value) {
   if (typeof value !== "number" || !Number.isFinite(value)) {
     return "The value passed is not a number";
-    let count
-    for (let i = 0; i  < value; i++){
-      count+=i
+    let count;
+    for (let i = 0; i < value; i++) {
+      count += i;
     }
   }
-return count
+  return count;
   if (value >= 0) {
     return (value * (Math.abs(value) + 1)) / 2;
   }
   console.log(sum(5));
-  
+
   return -((Math.abs(value) * (Math.abs(value) + 1)) / 2);
 }
 
-function factorial(value) {
+function factorial(number) {
   if (typeof value !== "number" || !Number.isInteger(value) || value < 0) {
     throw new RangeError("Factorial requires a non-negative integer");
   }
@@ -28,24 +28,25 @@ function factorial(value) {
   return result;
 }
 
-function funkyMath(...values) {
-  if (values.length === 2) {
-    return values[1] - values[0];
+function funkyMath(a, b, c, d) {
+  if (a && b && c && d) {
+    return (a + b) / (c + d);
   }
 
-  if (values.length === 3) {
-    return values[0] + values[1] + values[2];
+  if (a && b && c) {
+    return a + b + c;
   }
 
-  if (values.length === 4) {
-    return (values[0] + values[1]) / (values[2] + values[3]);
+  if (a && b) {
+    return b - a;
   }
-
-  return "funkyMath expects 2, 3, or 4 arguments";
 }
+return "funkyMath expects 2, 3, or 4 arguments";
 
-const currentArray = [1, 2, 33, 45, 6, 44];
-const oddNumbers = [];
+let loops = [1, 2, 33, 45, 6, 44];
+for (let i = 0; i < loops.length; i++) {
+  if (loops[i] % 2 !== 0) console.log(loops[i]);
+}
 
 for (let index = currentArray.length - 1; index >= 0; index -= 1) {
   if (currentArray[index] % 2 !== 0) {
