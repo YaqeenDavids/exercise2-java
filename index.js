@@ -3,12 +3,8 @@ function sum(value) {
     return "The value passed is not a number";
   }
 
-  if (value % 1 !== 0) {
-    return "The value passed is not an integer";
-  }
-
   if (value >= 0) {
-    return (value * (value + 1)) / 2;
+    return (value * (Math.abs(value) + 1)) / 2;
   }
 
   return -((Math.abs(value) * (Math.abs(value) + 1)) / 2);
@@ -54,7 +50,7 @@ for (let index = currentArray.length - 1; index >= 0; index -= 1) {
 
 oddNumbers.sort((first, second) => first - second);
 
-const me = {
+let me = {
   firstName: "Yaqeen",
   lastName: "Davids",
   age: 20,
@@ -64,6 +60,7 @@ const me = {
 
 me.favouriteFood = "pizza";
 delete me.age;
+console.log(me);
 
 module.exports = {
   sum,
