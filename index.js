@@ -1,12 +1,17 @@
 function sum(value) {
   if (typeof value !== "number" || !Number.isFinite(value)) {
     return "The value passed is not a number";
+    let count
+    for (let i = 0; i  < value; i++){
+      count+=i
+    }
   }
-
+return count
   if (value >= 0) {
     return (value * (Math.abs(value) + 1)) / 2;
   }
-
+  console.log(sum(5));
+  
   return -((Math.abs(value) * (Math.abs(value) + 1)) / 2);
 }
 
